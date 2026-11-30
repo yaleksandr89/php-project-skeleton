@@ -5,6 +5,8 @@
 [![CI](https://github.com/yaleksandr89/php-project-skeleton/actions/workflows/ci.yml/badge.svg)](https://github.com/yaleksandr89/php-project-skeleton/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-brightgreen?style=flat-square)](../../../LICENSE)
 
+![Couverture du modèle de projet PHP](../../assets/php-project-skeleton-readme-cover.png)
+
 ## Choisissez une langue
 
 | Русский | English | Español | 中文 | Français | Deutsch |
