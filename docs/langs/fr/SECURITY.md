@@ -11,7 +11,7 @@ Aucune version stable publiée ; les signalements concernent la branche par déf
 
 La frontière de sécurité est l’initialisation locale des fichiers et la chaîne d’approvisionnement (`Composer`, `CI`, code).
 
-Ne lancez pas l’initialiseur sur une copie non fiable ou modifiée.
+Exécutez l’initialiseur uniquement dans une copie fiable du modèle qui n’a pas encore été initialisée.
 
 ## Signaler une vulnérabilité
 
