@@ -11,7 +11,7 @@ Aún no hay versiones estables publicadas; se aceptan informes para la rama pred
 
 La frontera de seguridad es la inicialización local de archivos y la cadena de suministro (`Composer`, `CI` y código).
 
-No ejecute el inicializador en una copia no confiable o modificada.
+Ejecute el inicializador solo en una copia de confianza de la plantilla que aún no se haya inicializado.
 
 ## Notificar una vulnerabilidad
 

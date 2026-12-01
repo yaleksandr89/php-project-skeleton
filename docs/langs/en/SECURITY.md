@@ -11,7 +11,7 @@ No stable releases are published yet; reports are accepted for the current defau
 
 The actual security boundary is local file initialization and the supply chain (`Composer`, `CI` and source).
 
-Do not run the initializer in an untrusted or modified copy.
+Run the initializer only in a trusted, not yet initialized copy of the template.
 
 ## Reporting a vulnerability
 

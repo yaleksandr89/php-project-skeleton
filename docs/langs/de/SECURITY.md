@@ -11,7 +11,7 @@ Noch keine stabilen Releases; Meldungen betreffen den aktuellen Standardbranch.
 
 Sicherheitsgrenze sind lokale Dateiinitialisierung und Lieferkette (`Composer`, `CI`, Quellcode).
 
-Initialisierer nicht in unvertrauenswürdigen oder veränderten Kopien ausführen.
+Führen Sie den Initialisierer nur in einer vertrauenswürdigen, noch nicht initialisierten Kopie der Vorlage aus.
 
 ## Schwachstellen melden
 
